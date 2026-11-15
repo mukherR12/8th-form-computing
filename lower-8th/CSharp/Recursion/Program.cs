@@ -51,10 +51,14 @@ string PrettyPrintRecursive<T>(List<T> ls, int index)
 
 string PrettyPrint<T>(List<T> ls)
 {
+    if (ls.Count <= 0)
+    {
+        return "\"{}\"";
+    }
     return "\"{" + PrettyPrintRecursive(ls, 0) + "}\"";
 }
 
-bool isPrimeRecursive(int num, int divisor)
+bool IsPrimeRecursive(int num, int divisor)
 {
     if (divisor > num/divisor)
     {
@@ -64,16 +68,16 @@ bool isPrimeRecursive(int num, int divisor)
     {
         return false;
     }
-    return isPrimeRecursive(num, divisor + 1);
+    return IsPrimeRecursive(num, divisor + 1);
 }
 
-bool isPrime(int num)
+bool IsPrime(int num)
 {
     if (num < 2)
     {
         return false;
     }
-    return isPrimeRecursive(num, 2);
+    return IsPrimeRecursive(num, 2);
 }
 
 List<int> FibonacciIterative(int n)
@@ -186,7 +190,7 @@ void Hanoi(List<int> counters)
 Console.WriteLine(PrettyPrint(FirstNaturalNumbers(5)));
 List<int> ls = new List<int>() {2, 5, 7};
 Console.WriteLine(PrettyPrint(ls));
-Console.WriteLine(isPrime(17));
+Console.WriteLine(IsPrime(17));
 
 Console.WriteLine(PrettyPrint(FibonacciIterative(6)));
 Console.WriteLine(PrettyPrint(FibonacciRecursive(6)));
