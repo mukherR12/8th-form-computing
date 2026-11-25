@@ -1,0 +1,15 @@
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\bin\Debug\net10.0\ClassIntroduction.exe
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\bin\Debug\net10.0\ClassIntroduction.deps.json
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\bin\Debug\net10.0\ClassIntroduction.runtimeconfig.json
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\bin\Debug\net10.0\ClassIntroduction.dll
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\bin\Debug\net10.0\ClassIntroduction.pdb
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.AssemblyInfoInputs.cache
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.AssemblyInfo.cs
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.csproj.CoreCompileInputs.cache
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.sourcelink.json
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.dll
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\refint\ClassIntroduction.dll
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.pdb
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ClassIntroduction.genruntimeconfig.cache
+C:\Users\MukherR\OneDrive - St Paul`s School\Documents\GitHub\8th-form-computing\lower-8th\CSharp\ClassIntroduction\obj\Debug\net10.0\ref\ClassIntroduction.dll
