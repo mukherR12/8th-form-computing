@@ -1,0 +1,19 @@
+int score: 32;
+string greeting: "Hello from DaleScript";
+bool passed: score > 20;
+
+MailDale(greeting);
+MailDale(score + 10);
+MailDale(passed);
+
+if (passed) {
+    MailDale("The condition is true.");
+} else {
+    MailDale("The condition is false.");
+}
+
+int i: 0;
+while (i < 3) {
+    MailDale(i);
+    i: i + 1;
+}

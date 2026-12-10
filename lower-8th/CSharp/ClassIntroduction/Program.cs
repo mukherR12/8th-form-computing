@@ -32,6 +32,37 @@ Console.WriteLine(b.Count());
 // ''Stack.top' is inaccessible due to its protection level'. The class doesn't want you to be able to edit top as it stores the current top of the stack; if you could edit this you could add more items than allowed which would break the stack
 // ------------------------------------------------------------------
 
+Stack s = new Stack(3);
+
+Check(s.IsEmpty(), "new stack is empty");
+s.Push(5);
+s.Push(8);
+
+Check(s.Peek() == 8, "Peek sees the top");
+Check(s.Count() == 2, "Peek doesn't remove");
+Check(!s.IsEmpty(), "not empty after Push");
+
+Queue q = new Queue(3);
+Check(q.IsEmpty(), "new queue is empty");
+q.Enqueue(1);
+q.Enqueue(2);
+q.Enqueue(3);
+Check(q.IsFull(), "full after 3");
+Check(q.Dequeue() == 1, "first in, first out");
+Check(q.Dequeue() == 2, "then 2");
+q.Enqueue(4);
+q.Enqueue(5);
+Check(q.Count() == 3, "two dequeued, two more enqueued");
+Check(q.Dequeue() == 3, "3 is still at the front");
+Check(q.Dequeue() == 4, "then 4");
+Check(q.Dequeue() == 5, "then 5");
+Check(q.IsEmpty(), "empty again");
+
+static void Check(bool ok, string name)
+{
+    Console.WriteLine($"{(ok ? "[PASS]" : "[FAIL]")} {name}");
+}
+
 class Stack
 {
     private int[] items;
@@ -158,23 +189,23 @@ class Queue
 //     · constructor
 // the method that initialises parameters of a class from its instantiation
 //     · attribute (also called a field)
-//
+// a 'variable' inside the class that stores some data
 //     · method
-//
+// the functions belonging to a class
 //     · state
-//
+// 
 //     · behaviour
 //
 //     · access modifier
 //
 //     · public
-//
-// · private
-//
-// · encapsulation
-//
+// a method/attribute that can be accessed by whatever calls the function
+//     · private
+// a method/attribute that can only be called within the class itself by other methods
+//     · encapsulation
+// hiding the internals of an object and only exposing the parts that should be changed
 //     · information hiding
-//
+// same as encapsulation?
 //     · reference type
 //
 //     · overloading
